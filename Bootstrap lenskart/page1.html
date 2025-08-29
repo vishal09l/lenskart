@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/images//favicon.jpg">
+    <title>Lenskart</title>
+    <style>
+        .card:hover .dropdown-menu {
+            display: block;
+            position: absolute;
+            top: 100%;
+            left: -17px;
+            width: 200px;
+            z-index: 1000;
+        }
+
+        .dropdown-menu {
+            display: none;
+        }
+
+        .card {
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-4 col-md-12"><img
+                    src="https://static.lenskart.com/media/desktop/img/site-images/main_logo.svg" alt="Logo">
+                <img src="https://static1.lenskart.com/media/desktop/img/republic/eye/new-toll-number.png" alt=""
+                    style="width: 171px;">
+            </div>
+            <div class=" col-lg-4 col-md-6 search-container" style="height: 61px;">
+                <form action="/action_page.php">
+                    <input type="text" placeholder="What are you looking for ?" name="search"
+                        style="border: 1px solid #000042;">
+                    <button type="submit"><i class="fa fa-search"></i></button>
+                </form>
+            </div>
+            <div class="col-lg-4" style="    display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 61px;    font-size: 13px;
+            ">
+                <a href="#" style="padding-right: 30px;color: #000042;">Track Order
+                </a>
+                <a href="#" class="btn " data-bs-toggle="modal" data-bs-target="#loginModal "
+                    style="padding-right: 30px;color: #000042;">Sign In
+                    &
+                    Sign Up</a>
+                <a href="#" style="padding-right: 30px;color: #000042;"><i class="fa-solid fa-heart"></i>Wishlist
+                </a>
+                <a href="#" style="padding-right: 30px;color: #000042;"><i class="fa-solid fa-cart-shopping"></i>Cart
+                </a>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-md-12">
+                <nav class="navbar navbar-expand-sm bg-light navbar-light">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapsibleNavbar">
+                        <span class="navbar-toggler-icon"> </span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                        <ul class="navbar-nav">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link  active dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown">Eyeglasses</a>
+                                <ul class="dropdown-menu">
+                                    <li> <a class="dropdown-item" href="#">Men</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Women</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Kids</a> </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown">Screen Glasses</a>
+                                <ul class="dropdown-menu">
+                                    <li> <a class="dropdown-item" href="#">Men</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Women</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Kids</a> </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown">Kids Glasses</a>
+                            
+                                <div class="dropdown-menu">
+                                    <img src="https://static1.lenskart.com/media/desktop/img/May22/computer-glasses.jpg"
+                                        class="dropdown-item" alt="">
+                                    <img src="https://static1.lenskart.com/media/desktop/img/May22/glasses.jpg" class="dropdown-item" alt="">
+                                    <img src="https://static1.lenskart.com/media/desktop/img/May22/Sunnies.jpg" class="dropdown-item" alt="">
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown">Contact Lenses</a>
+                                <ul class="dropdown-menu">
+                                    <li> <a class="dropdown-item" href="#">Men</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Women</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Kids</a> </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown">Sunglasses</a>
+                                <ul class="dropdown-menu">
+                                    <li> <a class="dropdown-item" href="#">Men</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Women</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Kids</a> </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown">Home Eye-test</a>
+                                
+                                <div class="dropdown-menu">
+                                    <img src="https://static1.lenskart.com/media/desktop/img/HomeTryOut.png" alt="" class="dropdown-item" style="width: 35rem;">
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown">Store Locator</a>
+                                <ul class="dropdown-menu">
+                                    <li> <a class="dropdown-item" href="#">Delhi</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Mumbai</a> </li>
+                                    <li> <a class="dropdown-item" href="#">Check your nearest store</a> </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+
+        </div>
+
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12" style="width: 1350px;"></div>
+            <img src="https://static1.lenskart.com/media/desktop/img/7-oct-24/vc-plp-7oct.jpg" alt=""
+                style="width:100%;">
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="row">
+            <!-- Card 1 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//model/l/i/blue-block-phone-&-computer-glasses:-black-full-rim-square-lenskart-air-signia-la-e13069-c1_7_dec_model_shoot188779_137974_13_dec_2022.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Lenskart Air</h5>
+                        <p class="card-text">₹2000</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//model/j/i/gunmetal-black-full-rim-square-john-jacobs-tr-flex-jj-e16116-c2-eyeglasses_5_march_m_f_shoot393844_211193_28_03_2024.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">John Jacobs</h5>
+                        <p class="card-text">₹3500</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//model/v/i/gold-pink-transparent-full-rim-rectangle-vincent-chase-blend-edit-vc-e14974-c2-eyeglasses_4_nov_2022_m_f_shoot172665_07_11_2022.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Vincent Chase</h5>
+                        <p class="card-text">₹2000</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//model/j/i/pink-gold-pink-full-rim-cat-eye-john-jacobs-tr-flex-jj-e-14409-c6-eyeglasses_6_aug_m_f28249_14aug24.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">John Jacobs</h5>
+                        <p class="card-text">₹3500</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <!-- Card 1 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//model/l/i/grey-transparent-grey-full-rim-square-lenskart-air-essentials-la-e14362-c1-eyeglasses_24_may_male_shoot271376_150581_31_05_2023.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Black Full Rim Square</h5>
+                        <p class="card-text">₹2000</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//model/j/o/john-jacobs-jj-e13343-c2-eyeglasses_21_DEC_JJ_FEMALE_SHOOT30239_142515.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Gunmetal Rim Square</h5>
+                        <p class="card-text">₹3500</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//model/v/i/copper-brown-full-rim-round-vincent-chase-sleek-steel-vc-e15069-c2-eyeglasses_7_dec_model_shoot194241_204441_28_12_2022.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pink Rim Rectangle</h5>
+                        <p class="card-text">₹2000</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card">
+                    <img src="https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//j/i/black-gold-black-full-rim-round-john-jacobs-tr-flex-jj-e14410-c6-eyeglasses_26_june_m_f448163_217998_02_07_2024.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pink Full Rim Cat Eye</h5>
+                        <p class="card-text">₹3500</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Lenskart</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Name</label>
+                            <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Phone No</label>
+                            <input type="password" class="form-control" id="password" placeholder="Password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Popup Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="successModalLabel">Success</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Welcome to Lenskart!
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>

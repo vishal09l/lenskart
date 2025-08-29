@@ -1,0 +1,29 @@
+input[type='text'] {
+  padding: 6px;
+  margin-top: 16px;
+  font-size: 17px;
+  width: 87%;
+  border-radius: 12px;
+  border: none;
+}
+
+.search-container button {
+  float: right;
+  padding: 5px 7px;
+  margin-top: 16px;
+  margin-right: 16px;
+  background: #ddd;
+  font-size: 17px;
+  border: none;
+  margin-bottom: 9px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.search-container button:hover {
+  background: #ccc;
+}
+
+.custom-padding {
+  padding-left:34rem; /* Adjust as needed */
+}
